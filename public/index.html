@@ -6,13 +6,13 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lacasadejenni.com/">
   <meta property="og:title" content="La Casa de Jenni — Comida de domingo, hecha por Jenni">
-  <meta property="og:description" content="Pollo payés relleno (65 €) y tartas caseras (60 €), por encargo. Haz tu pedido por WhatsApp.">
+  <meta property="og:description" content="Pollo payés relleno (65 €) y tartas caseras (60 €), por encargo en Barcelona y L'Hospitalet. Haz tu pedido por WhatsApp.">
   <meta property="og:image" content="https://lacasadejenni.com/assets/pollo.jpg">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FoodEstablishment", "@id": "https://lacasadejenni.com/#negocio", "name": "La Casa de Jenni", "url": "https://lacasadejenni.com/", "description": "Pollo payés relleno y tartas caseras por encargo. Pedidos por WhatsApp.", "image": "https://lacasadejenni.com/assets/pollo.jpg", "logo": "https://lacasadejenni.com/assets/logo-lazo.svg", "servesCuisine": "Casera", "priceRange": "60 € – 65 €", "makesOffer": [{"@type": "Offer", "price": "65", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Pollo payés relleno"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de nata y melocotón"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de melocotón y cereza"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de chocolate"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de crema y chocolate"}}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lacasadejenni.com/", "name": "La Casa de Jenni", "dateModified": "2026-11-23", "about": {"@id": "https://lacasadejenni.com/#negocio"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FoodEstablishment", "@id": "https://lacasadejenni.com/#negocio", "name": "La Casa de Jenni", "url": "https://lacasadejenni.com/", "description": "Pollo payés relleno y tartas caseras por encargo. Pedidos por WhatsApp.", "image": "https://lacasadejenni.com/assets/pollo.jpg", "logo": "https://lacasadejenni.com/assets/logo-lazo.svg", "telephone": "+34645466308", "areaServed": ["Barcelona", "L'Hospitalet de Llobregat"], "servesCuisine": "Casera", "priceRange": "60 € – 65 €", "makesOffer": [{"@type": "Offer", "price": "65", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Pollo payés relleno"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de nata y melocotón"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de melocotón y cereza"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de chocolate"}}, {"@type": "Offer", "price": "60", "priceCurrency": "EUR", "itemOffered": {"@type": "Product", "name": "Tarta de crema y chocolate"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://lacasadejenni.com/", "name": "La Casa de Jenni", "dateModified": "2026-12-01", "about": {"@id": "https://lacasadejenni.com/#negocio"}}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>La Casa de Jenni — Comida de domingo, hecha por Jenni</title>
-  <meta name="description" content="Pollo payés relleno (65 €) y tartas caseras de nata, fruta y chocolate (60 €), por encargo. Haz tu pedido por WhatsApp.">
+  <meta name="description" content="Pollo payés relleno (65 €) y tartas caseras de nata, fruta y chocolate (60 €), por encargo en Barcelona y L'Hospitalet. Haz tu pedido por WhatsApp.">
   <meta name="theme-color" content="#2a1810">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
@@ -41,15 +41,11 @@
       --m3d-fuente: "Archivo", system-ui, sans-serif;
       --m3d-fuente-titulos: "Yeseva One", Georgia, serif;
     }
-    .m3d-titulo { font-weight: 400; letter-spacing: -0.005em; }
-    .m3d-lazo { color: #d2353a; }
-    .m3d-celebraciones { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: .9rem; }
-    .m3d-celebraciones li { display: grid; gap: .1rem; padding-left: 1rem; border-left: 2px solid var(--m3d-acento); }
-    .m3d-celebraciones span { opacity: .75; font-size: .95rem; }
   </style>
+  <link rel="stylesheet" href="assets/jenni.css">
+  <link rel="preload" as="image" href="assets/pollo.jpg">
 </head>
-<!-- data-whatsapp: falta el número de Jenni (teléfono por confirmar). Al tenerlo: data-whatsapp="346XXXXXXXX" -->
-<body data-negocio="La Casa de Jenni">
+<body data-negocio="La Casa de Jenni" data-whatsapp="34645466308">
 
   <div class="m3d-intro" aria-hidden="true">
     <img src="assets/logo-lazo.svg" alt="">
@@ -78,48 +74,91 @@
           {"id":"ambiente","tipo":"particulas","cantidad":90,"tamano":0.06}
         ]'>
 
-    <!-- 1 · APERTURA -->
-    <section id="inicio" class="m3d-seccion m3d-seccion--centro m3d-seccion--hero"
-             data-3d='{"rot":[28,0,0],"pos":[0,1.05,0],"escala":0.62,"cam":[0,0,6.6],"mira":[0,0,0],"explota":0,"luz":1.1,
+    <!-- 1 · PORTADA: la foto real del pollo, precio y zona. El objeto 3D espera a la carta. -->
+    <section id="inicio" class="m3d-seccion jn-hero"
+             data-3d='{"rot":[28,0,0],"pos":[-1.7,-0.6,0],"escala":0.5,"opacidad":0,"cam":[0,0,6.6],"mira":[0,0,0],"explota":0,"luz":1.1,
                        "objetos":{"ambiente":{"opacidad":0.5}}}'>
       <div class="m3d-hero-entra">
-        <span class="m3d-etiqueta">La Casa de Jenni · por encargo</span>
+        <span class="m3d-etiqueta">Por encargo en Barcelona y L'Hospitalet</span>
         <h1 class="m3d-titulo m3d-titulo--xl m3d-split">Comida de domingo, hecha por Jenni.</h1>
-        <p class="m3d-texto m3d-texto--grande">Pollo payés relleno y tartas caseras, por encargo.</p>
+        <p class="m3d-texto m3d-texto--grande">Pollo payés relleno, entero y al horno, y tartas caseras. Lo encargas por WhatsApp y Jenni lo cocina para tu día.</p>
         <div class="m3d-botones">
-          <a class="m3d-boton m3d-pulso" href="#productos">Ver lo que hace</a>
-          <a class="m3d-boton m3d-boton--fantasma" href="#pedir">Cómo pedir</a>
+          <a class="m3d-boton m3d-pulso" href="#productos">Encargar el pollo</a>
+          <a class="m3d-boton m3d-boton--fantasma" href="#" data-whatsapp-texto="Hola Jenni, quiero hacerte una pregunta sobre un encargo."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.500 8.500 0 0 0-7.300 12.800L3.500 20.500l4.400-1.100A8.500 8.500 0 1 0 12 3.500Z"/><path d="M9 8.800c0 3.200 2.500 5.900 5.700 6.200l1.100-1.600-1.900-1-.9.800c-.9-.5-1.600-1.200-2-2.100l.8-.900-.9-1.900Z" fill="currentColor" stroke="none"/></svg> Escribir a Jenni</a>
         </div>
+        <p class="jn-nota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.500 19.500 7"/></svg> Te responde Jenni en persona y te confirma el día.</p>
       </div>
-      <div class="m3d-pista">Desliza</div>
-    </section>
-
-    <!-- 2 · DE SU COCINA -->
-    <section id="historia" class="m3d-seccion m3d-seccion--izq"
-             data-3d='{"rot":[22,40,0],"pos":[1.35,0,0],"escala":1,"cam":[0,0.2,6],
-                       "objetos":{"logo":{"pos":[2.55,1.6,-0.9],"rot":[0,-22,0],"escala":0.32,"opacidad":1}}}'>
-      <span class="m3d-etiqueta m3d-reveal">De su cocina</span>
-      <h2 class="m3d-titulo m3d-reveal">Sale de la cocina de Jenni.</h2>
-      <p class="m3d-texto m3d-reveal">Lo encargas, Jenni lo cocina para el día que le digas y te lo entrega. El pollo llega entero, relleno y al horno, envuelto <span class="m3d-lazo">con su lazo</span>.</p>
-      <figure class="m3d-foto m3d-foto--kenburns m3d-reveal">
-        <img src="assets/pollo.jpg" alt="Pollo payés relleno recién horneado, dorado y envuelto con un lazo rojo" loading="lazy">
+      <figure class="jn-retrato">
+        <div class="jn-retrato__marco">
+          <img src="assets/pollo.jpg" alt="Pollo payés relleno recién horneado, dorado y envuelto con un lazo rojo" fetchpriority="high">
+        </div>
+        <div class="jn-sello"><span><b>65&nbsp;€</b><small>entero y relleno</small></span></div>
+        <figcaption>Así llega: recién horneado y con su lazo.</figcaption>
       </figure>
     </section>
 
-    <!-- 3 · LA CARTA: cinco productos reales con su precio y pedido por WhatsApp -->
+    <ul class="jn-franja">
+      <li class="m3d-reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><strong>Se cocina para tu día</strong><span>Solo por encargo, nada hecho de antes.</span></li>
+      <li class="m3d-reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/></svg><strong>Barcelona y L'Hospitalet</strong><span>Recogida o entrega, lo acuerdas con Jenni.</span></li>
+      <li class="m3d-reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v11H9.500L5 20v-3.500H4Z"/></svg><strong>Pedido por WhatsApp</strong><span>Sale escrito y con el total. Sin registros.</span></li>
+    </ul>
+
+    <!-- 2 · JENNI: la persona detrás. HUECO 1: falta su foto. -->
+    <section id="historia" class="m3d-seccion jn-dos"
+             data-3d='{"rot":[22,40,0],"pos":[-1.7,-0.6,0],"escala":0.5,"opacidad":0,"cam":[0,0.2,6]}'>
+      <div class="jn-col">
+        <span class="m3d-etiqueta m3d-reveal">Quién cocina</span>
+        <h2 class="m3d-titulo m3d-reveal">Sale de la cocina de Jenni.</h2>
+        <p class="m3d-texto m3d-reveal">Lo encargas, Jenni lo cocina para el día que le digas y te lo entrega. El pollo llega entero, relleno y al horno, envuelto <span class="m3d-lazo">con su lazo</span>.</p>
+        <p class="jn-firma m3d-reveal">Jenni</p>
+      </div>
+      <figure class="jn-hueco jn-lado m3d-reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4Z"/><circle cx="12" cy="13.300" r="3.300"/></svg>
+        <strong>Falta: foto de Jenni</strong>
+        <span>En su cocina, con el delantal o sacando el pollo del horno.</span>
+      </figure>
+    </section>
+
+    <!-- 3 · EL POLLO POR DENTRO. HUECO 2: foto abierto, relleno y raciones. -->
+    <section id="pollo" class="m3d-seccion jn-dos jn-dos--inversa"
+             data-3d='{"rot":[26,100,0],"pos":[-1.7,0.2,0],"escala":0.6,"opacidad":0,"cam":[0,0,6]}'>
+      <div class="jn-col">
+        <span class="m3d-etiqueta m3d-reveal">El pollo payés</span>
+        <h2 class="m3d-titulo m3d-reveal">Entero, relleno y al horno.</h2>
+        <p class="m3d-texto m3d-reveal">Es el plato de la casa. Llega listo para poner en el centro de la mesa.</p>
+        <ul class="jn-lista m3d-reveal">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.500 19.500 7"/></svg><span>Pollo payés entero, horneado para el día del encargo.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.500 19.500 7"/></svg><span>Envuelto y con su lazo, listo para llevar o regalar.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.500 19.500 7"/></svg><span>Alérgenos: Jenni te los dice al hacer el pedido.</span></li>
+        </ul>
+        <div class="m3d-botones m3d-reveal">
+          <a class="m3d-boton" href="#productos">Encargarlo por 65&nbsp;€</a>
+        </div>
+      </div>
+      <figure class="jn-hueco jn-hueco--ancho jn-lado m3d-reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3.500L9 5.500h6L16.500 8H20v11H4Z"/><circle cx="12" cy="13.300" r="3.300"/></svg>
+        <strong>Falta: el pollo abierto</strong>
+        <span>Una foto del corte, qué lleva el relleno y para cuántas personas da.</span>
+      </figure>
+    </section>
+
+    <!-- 4 · LA CARTA: cinco productos reales con su precio y pedido por WhatsApp. Aquí entra la tarta 3D. -->
     <section id="productos" class="m3d-seccion m3d-seccion--der"
-             data-3d='{"rot":[30,160,0],"pos":[-1.7,0.4,0],"escala":0.72,"cam":[0,0,6],
-                       "objetos":{"logo":{"opacidad":0},"chocolate":{"pos":[-1.45,-0.85,0.3],"rot":[30,200,0],"escala":0.58,"opacidad":1}}}'>
+             data-3d='{"rot":[30,160,0],"pos":[-1.7,0.4,0],"escala":0.72,"opacidad":1,"cam":[0,0,6],
+                       "objetos":{"chocolate":{"pos":[-1.45,-0.85,0.3],"rot":[30,200,0],"escala":0.58,"opacidad":1}}}'>
       <span class="m3d-etiqueta m3d-reveal">La carta</span>
       <h2 class="m3d-titulo m3d-reveal">Pollo a 65&nbsp;€. Tartas a 60&nbsp;€.</h2>
       <div class="m3d-rejilla">
-        <article class="m3d-tarjeta m3d-reveal" data-producto="Pollo payés relleno" data-precio="65">
+        <article class="m3d-tarjeta m3d-tarjeta--estrella m3d-reveal" data-producto="Pollo payés relleno" data-precio="65">
           <img src="assets/pollo.jpg" alt="Pollo payés relleno envuelto con lazo rojo" loading="lazy">
-          <h3>Pollo payés relleno</h3>
-          <p>Entero, relleno y al horno. Llega envuelto, con su lazo.</p>
-          <span class="m3d-precio">65 €</span>
-          <small class="m3d-alergenos">Alérgenos: pregúntanos al hacer el pedido</small>
-          <button type="button" class="m3d-boton m3d-boton--fantasma m3d-anadir">Añadir al pedido</button>
+          <div>
+            <span class="jn-chip">El plato de la casa</span>
+            <h3>Pollo payés relleno</h3>
+            <p>Entero, relleno y al horno. Llega envuelto, con su lazo.</p>
+            <span class="m3d-precio">65 €</span>
+            <small class="m3d-alergenos">Alérgenos: pregúntanos al hacer el pedido</small>
+            <button type="button" class="m3d-boton m3d-anadir">Añadir al pedido</button>
+          </div>
         </article>
         <article class="m3d-tarjeta m3d-reveal" data-producto="Tarta de nata y melocotón" data-precio="60">
           <img src="assets/tarta-melocoton.jpg" alt="Tarta de nata montada con melocotón en almíbar" loading="lazy">
@@ -156,7 +195,7 @@
       </div>
     </section>
 
-    <!-- 4 · CÓMO PEDIR: la cámara baja sobre la tarta y las capas se separan -->
+    <!-- 5 · CÓMO PEDIR: la cámara baja sobre la tarta y las capas se separan -->
     <section id="pedir" class="m3d-seccion m3d-seccion--izq"
              data-3d='{"rot":[38,250,0],"pos":[1.25,0,0],"escala":1.1,"cam":[0,0.3,5],"mira":[0.3,0,0],"explota":0.55,"luz":1.25,
                        "objetos":{"chocolate":{"opacidad":0}}}'>
@@ -165,36 +204,44 @@
       <ol class="m3d-puntos">
         <li class="m3d-reveal"><strong>Eliges</strong><span>Pollo, tartas y el día que lo quieres.</span></li>
         <li class="m3d-reveal"><strong>Lo envías por WhatsApp</strong><span>Sale escrito, con el total. Jenni te confirma.</span></li>
-        <li class="m3d-reveal"><strong>Lo recoges</strong><span>El día acordado. Zona de recogida: por confirmar.</span></li>
+        <li class="m3d-reveal"><strong>Lo recibes</strong><span>El día acordado, en Barcelona o L'Hospitalet. Recogida o entrega, lo habláis.</span></li>
       </ol>
     </section>
 
-    <!-- 5 · CELEBRACIONES (la puerta al catering) -->
+    <!-- 6 · NAVIDAD Y CELEBRACIONES (la puerta al catering) -->
     <section id="celebraciones" class="m3d-seccion m3d-seccion--der"
              data-3d='{"rot":[25,400,0],"pos":[-1.3,0.1,0],"escala":1,"cam":[0,0,6],"mira":[0,0,0],"explota":0,"luz":1}'>
-      <span class="m3d-etiqueta m3d-reveal">Celebraciones</span>
-      <h2 class="m3d-titulo m3d-reveal">¿Una celebración en casa?</h2>
+      <span class="m3d-etiqueta m3d-reveal">Navidad y celebraciones</span>
+      <h2 class="m3d-titulo m3d-reveal">¿Mesa grande en casa?</h2>
       <p class="m3d-texto m3d-reveal">Cuéntale a Jenni cuántos sois y qué queréis en la mesa. Lo habláis por WhatsApp.</p>
       <ul class="m3d-celebraciones m3d-reveal">
+        <li class="jn-navidad"><strong>Navidad</strong><span>Nochebuena, Navidad, Fin de año y Reyes. Dile el día cuanto antes.</span></li>
         <li><strong>Comuniones</strong><span>Pollo y tarta para toda la familia</span></li>
         <li><strong>Cumpleaños</strong><span>La tarta, o la comida entera</span></li>
         <li><strong>Comidas de empresa</strong><span>Bandejas para compartir en la oficina</span></li>
       </ul>
       <div class="m3d-botones m3d-reveal">
-        <a class="m3d-boton" href="#" data-whatsapp-texto="Hola Jenni, quiero preparar una celebración. Somos ___ personas y sería el día ___.">Escribir a Jenni</a>
+        <a class="m3d-boton" href="#" data-whatsapp-texto="Hola Jenni, quiero hacer un encargo para Navidad. Sería el día ___ y somos ___ personas.">Encargar para Navidad</a>
+        <a class="m3d-boton m3d-boton--fantasma" href="#" data-whatsapp-texto="Hola Jenni, quiero preparar una celebración. Somos ___ personas y sería el día ___.">Otra celebración</a>
       </div>
     </section>
 
-    <!-- 6 · CIERRE -->
+    <!-- 7 · CIERRE con contacto real -->
     <section id="cierre" class="m3d-seccion m3d-seccion--centro m3d-seccion--abajo"
-             data-3d='{"rot":[30,720,0],"pos":[-0.7,1.0,0],"escala":0.55,"cam":[0,0,6.6],"mira":[0,0,0],"explota":0,"luz":1.2,
-                       "objetos":{"logo":{"pos":[0.85,1.1,0],"rot":[0,0,0],"escala":0.42,"opacidad":1},"ambiente":{"opacidad":0.5}}}'>
+             data-3d='{"rot":[30,720,0],"pos":[-0.7,1.3,0],"escala":0.48,"cam":[0,0,6.6],"mira":[0,0,0],"explota":0,"luz":1.2,
+                       "objetos":{"logo":{"pos":[0.75,1.4,0],"rot":[0,0,0],"escala":0.36,"opacidad":1},"ambiente":{"opacidad":0.5}}}'>
       <span class="m3d-etiqueta m3d-reveal">La Casa de Jenni</span>
       <h2 class="m3d-titulo m3d-titulo--xl m3d-reveal">Gracias por encargar en casa.</h2>
       <p class="m3d-texto m3d-texto--grande m3d-reveal">Cada pedido sale de mi cocina. Un abrazo, Jenni.</p>
       <div class="m3d-botones m3d-reveal" style="justify-content:center">
         <a class="m3d-boton m3d-pulso" href="#productos">Hacer un pedido</a>
+        <a class="m3d-boton m3d-boton--wa" href="#" data-whatsapp-texto="Hola Jenni, quiero hacer un encargo."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.500 8.500 0 0 0-7.300 12.800L3.500 20.500l4.400-1.100A8.500 8.500 0 1 0 12 3.500Z"/><path d="M9 8.800c0 3.200 2.500 5.900 5.700 6.200l1.100-1.600-1.900-1-.9.800c-.9-.5-1.600-1.200-2-2.100l.8-.900-.9-1.900Z" fill="currentColor" stroke="none"/></svg> WhatsApp</a>
       </div>
+      <dl class="jn-contacto m3d-reveal">
+        <div><dt>WhatsApp</dt><dd><a href="#" data-whatsapp-texto="Hola Jenni, quiero hacer un encargo.">645 46 63 08</a></dd></div>
+        <div><dt>Zona</dt><dd>Barcelona y L'Hospitalet</dd></div>
+        <div><dt>Encargos</dt><dd>Con el día que tú elijas</dd></div>
+      </dl>
     </section>
 
   </main>
@@ -205,7 +252,7 @@
       <a href="#pedir">Cómo pedir</a>
       <a href="#celebraciones">Celebraciones</a>
     </nav>
-    <div>La Casa de Jenni · pollo payés relleno y tartas caseras por encargo · <time datetime="2026-11-23">Precios actualizados en noviembre de 2026</time></div>
+    <div>La Casa de Jenni. Pollo payés relleno y tartas caseras por encargo en Barcelona y L'Hospitalet de Llobregat. <time datetime="2026-12-01">Precios actualizados en diciembre de 2026</time></div>
     <nav class="m3d-pie__legal" aria-label="Legal">
       <a href="aviso-legal.html">Aviso legal</a>
       <a href="privacidad.html">Privacidad</a>

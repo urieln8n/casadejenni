@@ -14,4 +14,5 @@ Todo lo que se publica está en `public/` (Cloudflare lo sirve según `wrangler.
 Es una DEMO: lleva `noindex` y `robots.txt` para que Google no la indexe todavía.
 La versión definitiva se genera con el Kit Webs 3D: `empaquetar-web.mjs --final`.
 
-Pendiente: número de WhatsApp, alérgenos, zona de recogida, datos legales del titular y registro sanitario.
+Pendiente: foto de Jenni, foto del pollo abierto con relleno y raciones, alérgenos, datos legales del titular y registro sanitario.
+`assets/jenni.css` es la capa propia de la web (portada con foto, franja de datos, huecos `.jn-hueco`).
