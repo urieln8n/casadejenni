@@ -18,5 +18,5 @@ Pendiente: foto de Jenni, foto del pollo abierto con relleno y raciones, alérge
 `assets/jenni.css` es la capa propia de la web (portada con foto, franja de datos, huecos `.jn-hueco`).
 
 ## Rama rediseno-confianza
-Rediseño completo sin motor 3D: `index.html` + `jenni.css` sobre `tokens.css` y `base.css` (Hallmark, tema Hedgerow). Fuentes en `fonts/`, fotos recortadas en `img/`.
+Rediseño completo sin motor 3D: `index.html` + `jenni.css` sobre `tokens.css` y `base.css` (Hallmark, dirección propia "mantel de domingo": crema, rojo lazo y dorado). Fuentes en `fonts/`, fotos recortadas en `img/`.
 La web anterior en 3D sigue en `main`; `motor-3d/` y `libs/` ya no se cargan desde la portada.

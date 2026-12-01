@@ -11,8 +11,9 @@
   <meta property="og:title" content="La Casa de Jenni: pollo payés relleno por encargo">
   <meta property="og:description" content="Entero, relleno y al horno, 65 €. Tartas caseras, 60 €. Por encargo en Barcelona y L’Hospitalet, pedido por WhatsApp.">
   <meta property="og:image" content="https://lacasadejenni.com/img/og.jpg">
-  <meta name="theme-color" content="#0f2a1c">
+  <meta name="theme-color" content="#f8f1e1">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="jenni.css">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","@id":"https://lacasadejenni.com/#negocio","name":"La Casa de Jenni","url":"https://lacasadejenni.com/","description":"Pollo payés relleno y tartas caseras por encargo. Pedidos por WhatsApp.","image":"https://lacasadejenni.com/img/og.jpg","telephone":"+34645466308","areaServed":["Barcelona","L’Hospitalet de Llobregat"],"servesCuisine":"Casera","priceRange":"60 € – 65 €","makesOffer":[{"@type":"Offer","price":"65","priceCurrency":"EUR","itemOffered":{"@type":"Product","name":"Pollo payés relleno"}},{"@type":"Offer","price":"60","priceCurrency":"EUR","itemOffered":{"@type":"Product","name":"Tarta de nata y melocotón"}},{"@type":"Offer","price":"60","priceCurrency":"EUR","itemOffered":{"@type":"Product","name":"Tarta de melocotón y cereza"}},{"@type":"Offer","price":"60","priceCurrency":"EUR","itemOffered":{"@type":"Product","name":"Tarta de chocolate"}},{"@type":"Offer","price":"60","priceCurrency":"EUR","itemOffered":{"@type":"Product","name":"Tarta de crema y chocolate"}}]}</script>
 </head>
@@ -25,9 +26,9 @@
       <ul class="nav__links">
         <li><a href="#carta">La carta</a></li>
         <li><a href="#pedir">Cómo pedir</a></li>
-        <li><a href="#fiestas">Navidad</a></li>
+        <li><a href="#navidad">Navidad</a></li>
       </ul>
-      <a class="btn btn--small" href="#carta">Encargar</a>
+      <a class="btn btn--primary btn--small" href="#carta">Encargar</a>
     </div>
   </header>
 
@@ -35,166 +36,153 @@
     <section class="hero">
       <div class="container hero__in">
         <div class="hero__texto">
-          <h1>Pollo payés relleno, hecho por Jenni.</h1>
-          <p class="lead">Entero y al horno, por encargo en Barcelona y L’Hospitalet.</p>
-          <div class="oferta"><b class="figure">65&nbsp;€</b><span>el pollo entero, envuelto y con su lazo</span></div>
+          <h1>Comida de domingo, <em>hecha por Jenni.</em></h1>
+          <p class="lead">Pollo payés relleno y tartas caseras, por encargo en Barcelona y L’Hospitalet.</p>
           <div class="acciones">
             <a class="btn btn--primary" href="#carta">Encargar el pollo</a>
             <a class="btn" href="https://wa.me/34645466308" data-wa="Hola Jenni, quiero hacerte una pregunta sobre un encargo.">Escribir a Jenni</a>
           </div>
         </div>
         <div class="hero__foto">
-          <figure class="photo" data-slot="portada" data-alt="Pollo payés relleno recién horneado, envuelto con un lazo rojo">
+          <figure class="pegatina">
             <picture>
               <source media="(max-width: 60rem)" srcset="img/pollo-portada-movil.jpg" width="780" height="954">
-              <img src="img/pollo-portada.jpg" width="1109" height="740" alt="Pollo payés relleno recién horneado, dorado y envuelto con un lazo rojo" fetchpriority="high" style="object-position: 50% 20%">
+              <img src="img/pollo-portada-movil.jpg" width="780" height="954" alt="Pollo payés relleno recién horneado, dorado y envuelto con un lazo rojo" fetchpriority="high" style="object-position: 50% 15%">
             </picture>
           </figure>
-          <p class="caption">Así llega a casa: recién horneado y con su lazo.</p>
+          <div class="sello"><b class="figure">65&nbsp;€</b><span>entero<br>y relleno</span></div>
         </div>
       </div>
     </section>
 
-    <section class="datos" aria-label="Lo esencial">
-      <div class="container">
-        <ul>
-          <li><strong>Se cocina para tu día</strong><span>Solo por encargo.</span></li>
-          <li><strong>Barcelona y L’Hospitalet</strong><span>Recogida o entrega.</span></li>
-          <li><strong>Pedido por WhatsApp</strong><span>Te responde Jenni.</span></li>
-        </ul>
-      </div>
-    </section>
+    <div class="cinta" aria-label="Lo esencial">
+      <div class="cinta__pista"><ul><li>Se cocina para tu día</li><li>Barcelona y L’Hospitalet</li><li>Pedido por WhatsApp</li><li>Solo por encargo</li></ul><ul aria-hidden="true"><li>Se cocina para tu día</li><li>Barcelona y L’Hospitalet</li><li>Pedido por WhatsApp</li><li>Solo por encargo</li></ul></div>
+    </div>
 
-    <section class="section cerca" id="pollo">
+    <section class="section" id="pollo">
       <div class="container dos">
-        <div class="dos__a">
-          <figure class="photo" data-slot="cerca" data-alt="La piel dorada del pollo, de cerca">
-            <img src="img/pollo-cerca.jpg" width="700" height="560" alt="La piel dorada y con hierbas del pollo payés, de cerca" loading="lazy">
-          </figure>
+        <div class="dos__a" data-r>
+          <figure class="foto-ladeada"><img src="img/pollo-cerca.jpg" width="700" height="560" alt="La piel dorada y con hierbas del pollo payés, de cerca" loading="lazy"></figure>
         </div>
-        <div class="dos__b">
-          <h2>El plato de la casa.</h2>
-          <ul class="filas">
-            <li><b>Cómo se hace</b><span>Relleno y al horno, para el día del encargo.</span></li>
-            <li><b>Cómo llega</b><span>Envuelto y con su lazo, para llevar o regalar.</span></li>
-            <li><b>Relleno y raciones</b><span><span class="fill" data-fill="relleno">qué lleva y para cuántos da, por confirmar con Jenni</span></span></li>
+        <div class="dos__b" data-r>
+          <h2>Dorado, relleno y con su lazo.</h2>
+          <ul class="razones">
+            <li>Pollo payés entero, al horno para el día del encargo.</li>
+            <li>Llega envuelto, listo para llevar o regalar.</li>
+            <li><span class="fill" data-fill="relleno">Qué lleva el relleno y para cuántos da, por confirmar con Jenni</span></li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="section band--cream" id="carta">
+    <div class="mantel tira" aria-hidden="true"></div>
+    <section class="section carta" id="carta">
       <div class="container">
-        <div class="carta__cab">
-          <h2>La carta.</h2>
+        <div class="carta__cab" data-r>
+          <h2>La carta de casa.</h2>
           <p>Elige cuántos quieres y envía el pedido por WhatsApp.</p>
         </div>
-        <ul class="index">
-          <li data-producto="Pollo payés relleno" data-precio="65">
-            <figure class="photo mini" data-slot="m1"><img src="img/mini-pollo.jpg" width="320" height="320" alt="Pollo payés relleno con lazo rojo" loading="lazy"></figure>
-            <div class="txt"><h3>Pollo payés relleno</h3><p>Entero, relleno y al horno. Con su lazo.</p></div>
+        <ul class="platos">
+          <li class="plato plato--estrella" data-r data-producto="Pollo payés relleno" data-precio="65">
+            <figure class="mini"><img src="img/mini-pollo.jpg" width="320" height="320" alt="Pollo payés relleno con lazo rojo" loading="lazy"></figure>
+            <div><span class="chapa">El plato de la casa</span><h3>Pollo payés relleno</h3><p>Entero, relleno y al horno. Con su lazo.</p></div>
             <b class="figure">65 €</b>
             <div class="paso"><button type="button" data-menos aria-label="Quitar un pollo payés relleno">−</button><output>0</output><button type="button" data-mas aria-label="Añadir un pollo payés relleno">+</button></div>
           </li>
-          <li data-producto="Tarta de nata y melocotón" data-precio="60">
-            <figure class="photo mini" data-slot="m2"><img src="img/mini-tarta-melocoton.jpg" width="320" height="320" alt="Tarta de nata con melocotón en almíbar" loading="lazy"></figure>
-            <div class="txt"><h3>Tarta de nata y melocotón</h3><p>Nata montada y melocotón en almíbar.</p></div>
+          <li class="plato" data-r data-producto="Tarta de nata y melocotón" data-precio="60">
+            <figure class="mini"><img src="img/mini-tarta-melocoton.jpg" width="320" height="320" alt="Tarta de nata con melocotón en almíbar" loading="lazy"></figure>
+            <h3>Nata y melocotón</h3><p>Nata montada y melocotón en almíbar.</p>
             <b class="figure">60 €</b>
             <div class="paso"><button type="button" data-menos aria-label="Quitar una tarta de nata y melocotón">−</button><output>0</output><button type="button" data-mas aria-label="Añadir una tarta de nata y melocotón">+</button></div>
           </li>
-          <li data-producto="Tarta de melocotón y cereza" data-precio="60">
-            <figure class="photo mini" data-slot="m3"><img src="img/mini-tarta-cerezas.jpg" width="320" height="320" alt="Tarta con melocotón, cerezas y borde de nata" loading="lazy"></figure>
-            <div class="txt"><h3>Tarta de melocotón y cereza</h3><p>Melocotón en flor, cerezas y un borde de nata.</p></div>
+          <li class="plato" data-r data-producto="Tarta de melocotón y cereza" data-precio="60">
+            <figure class="mini"><img src="img/mini-tarta-cerezas.jpg" width="320" height="320" alt="Tarta con melocotón, cerezas y borde de nata" loading="lazy"></figure>
+            <h3>Melocotón y cereza</h3><p>Melocotón en flor, cerezas y borde de nata.</p>
             <b class="figure">60 €</b>
             <div class="paso"><button type="button" data-menos aria-label="Quitar una tarta de melocotón y cereza">−</button><output>0</output><button type="button" data-mas aria-label="Añadir una tarta de melocotón y cereza">+</button></div>
           </li>
-          <li data-producto="Tarta de chocolate" data-precio="60">
-            <figure class="photo mini" data-slot="m4"><img src="img/mini-tarta-chocolate.jpg" width="320" height="320" alt="Tarta de chocolate con virutas y rosetas de crema" loading="lazy"></figure>
-            <div class="txt"><h3>Tarta de chocolate</h3><p>Virutas de chocolate y rosetas de crema.</p></div>
+          <li class="plato" data-r data-producto="Tarta de chocolate" data-precio="60">
+            <figure class="mini"><img src="img/mini-tarta-chocolate.jpg" width="320" height="320" alt="Tarta de chocolate con virutas y rosetas de crema" loading="lazy"></figure>
+            <h3>Chocolate</h3><p>Virutas de chocolate y rosetas de crema.</p>
             <b class="figure">60 €</b>
             <div class="paso"><button type="button" data-menos aria-label="Quitar una tarta de chocolate">−</button><output>0</output><button type="button" data-mas aria-label="Añadir una tarta de chocolate">+</button></div>
           </li>
-          <li data-producto="Tarta de crema y chocolate" data-precio="60">
-            <figure class="photo mini" data-slot="m5"><img src="img/mini-tarta-moka.jpg" width="320" height="320" alt="Tarta de crema con virutas oscuras" loading="lazy"></figure>
-            <div class="txt"><h3>Tarta de crema y chocolate</h3><p>Crema suave, virutas oscuras y un borde rizado.</p></div>
+          <li class="plato" data-r data-producto="Tarta de crema y chocolate" data-precio="60">
+            <figure class="mini"><img src="img/mini-tarta-moka.jpg" width="320" height="320" alt="Tarta de crema con virutas oscuras" loading="lazy"></figure>
+            <h3>Crema y chocolate</h3><p>Crema suave y virutas oscuras.</p>
             <b class="figure">60 €</b>
             <div class="paso"><button type="button" data-menos aria-label="Quitar una tarta de crema y chocolate">−</button><output>0</output><button type="button" data-mas aria-label="Añadir una tarta de crema y chocolate">+</button></div>
           </li>
         </ul>
-        <div class="total">
-          <div class="total__suma"><span class="label">Tu pedido</span><b class="figure" data-total aria-live="polite">0 €</b></div>
+        <div class="total" data-r>
+          <div class="total__suma"><span>Tu pedido</span><b class="figure" data-total aria-live="polite">0 €</b></div>
           <a class="btn btn--primary" data-enviar href="https://wa.me/34645466308" aria-disabled="true">Enviar el pedido por WhatsApp</a>
         </div>
         <p class="nota">Pregunta por los alérgenos al hacer el pedido.</p>
       </div>
     </section>
+    <div class="mantel tira" aria-hidden="true"></div>
 
-    <section class="section jenni" id="pedir">
-      <div class="container dos dos--inversa">
-        <div class="dos__a">
-          <figure class="photo" data-slot="jenni" data-alt="Jenni en su cocina">
-            <strong>Aquí va la foto de Jenni</strong>
-            <span>En su cocina, con el delantal o sacando el pollo del horno.</span>
+    <section class="section" id="pedir">
+      <div class="container dos">
+        <div class="dos__a" data-r>
+          <figure class="polaroid">
+            <div data-slot="jenni" data-alt="Jenni en su cocina">
+              <strong>Aquí va la foto de Jenni</strong>
+              <span>En su cocina, con el delantal o sacando el pollo del horno.</span>
+            </div>
+            <figcaption>Un abrazo, Jenni</figcaption>
           </figure>
         </div>
-        <div class="dos__b">
+        <div class="dos__b" data-r>
           <h2>Sale de la cocina de Jenni.</h2>
-          <p class="lead" style="margin-top: var(--space-lg)">Lo encargas, ella lo cocina para el día que le digas y te lo entrega.</p>
-          <ol class="filas pasos">
+          <ol class="pasos">
             <li><span><b>Eliges</b>Pollo, tartas y el día que lo quieres.</span></li>
             <li><span><b>Lo envías por WhatsApp</b>Sale escrito y con el total. Jenni te confirma.</span></li>
             <li><span><b>Lo recibes</b>En Barcelona o L’Hospitalet, recogida o entrega.</span></li>
           </ol>
-          <p class="firma">Un abrazo, Jenni</p>
         </div>
       </div>
     </section>
 
-    <section class="section band--deep" id="fiestas">
+    <section class="section navidad" id="navidad">
       <div class="container dos">
-        <div class="dos__a dos__a--5">
-          <h2>Navidad y mesas grandes.</h2>
-          <p class="lead" style="margin-top: var(--space-lg)">Dile a Jenni cuántos sois y el día. Cuanto antes, mejor.</p>
+        <div class="dos__a" data-r>
+          <h2>Esta Navidad cocina Jenni.</h2>
+          <p class="lead">Dile cuántos sois y el día. Cuanto antes, mejor.</p>
           <div class="acciones">
             <a class="btn" href="https://wa.me/34645466308" data-wa="Hola Jenni, quiero hacer un encargo para Navidad. Sería el día ___ y somos ___ personas.">Encargar para Navidad</a>
           </div>
         </div>
-        <div class="dos__b dos__b--7">
+        <div class="dos__b" data-r>
           <ul class="fiestas">
-            <li><h3>Navidad</h3><span>Nochebuena, Navidad, Fin de año y Reyes.</span></li>
-            <li><h3>Comuniones</h3><span>Pollo y tarta para toda la familia.</span></li>
-            <li><h3>Cumpleaños</h3><span>La tarta, o la comida entera.</span></li>
-            <li><h3>Comidas de empresa</h3><span>Bandejas para compartir en la oficina.</span></li>
+            <li><h3>Navidad</h3>Nochebuena, Navidad, Fin de año y Reyes.</li>
+            <li><h3>Comuniones</h3>Pollo y tarta para toda la familia.</li>
+            <li><h3>Cumpleaños</h3>La tarta, o la comida entera.</li>
+            <li><h3>Comidas de empresa</h3>Bandejas para compartir en la oficina.</li>
           </ul>
         </div>
       </div>
     </section>
 
     <section class="section cierre">
-      <div class="container dos">
-        <div class="dos__a">
-          <h2>El domingo, que cocine Jenni.</h2>
-          <div class="acciones">
-            <a class="btn" href="#carta">Hacer un pedido</a>
-            <a class="btn" href="https://wa.me/34645466308" data-wa="Hola Jenni, quiero hacer un encargo.">WhatsApp 645 46 63 08</a>
-          </div>
-        </div>
-        <div class="dos__b">
-          <ul class="filas" style="margin-top: 0">
-            <li><b>Zona</b><span>Barcelona y L’Hospitalet de Llobregat.</span></li>
-            <li><b>Entrega</b><span>Recogida o a domicilio.</span></li>
-            <li><b>Pedidos</b><span>Por WhatsApp, al 645 46 63 08.</span></li>
-          </ul>
+      <div class="container" data-r>
+        <h2>El domingo, que cocine Jenni.</h2>
+        <p>Barcelona y L’Hospitalet de Llobregat. Recogida o a domicilio.</p>
+        <div class="acciones">
+          <a class="btn btn--primary" href="#carta">Hacer un pedido</a>
+          <a class="btn" href="https://wa.me/34645466308" data-wa="Hola Jenni, quiero hacer un encargo.">WhatsApp 645 46 63 08</a>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="mantel tira" aria-hidden="true"></div>
   <footer class="pie">
     <div class="container">
       <div class="pie__cols">
         <div class="pie__marca"><a class="marca" href="#main"><img src="img/logo-lazo.svg" alt="" width="38" height="28">La Casa de Jenni</a></div>
-        <div><h3>La casa</h3><ul><li><a href="#carta">La carta</a></li><li><a href="#pollo">El pollo payés</a></li><li><a href="#fiestas">Navidad</a></li></ul></div>
+        <div><h3>La casa</h3><ul><li><a href="#carta">La carta</a></li><li><a href="#pollo">El pollo payés</a></li><li><a href="#navidad">Navidad</a></li></ul></div>
         <div><h3>Pedidos</h3><ul><li><a href="#pedir">Cómo pedir</a></li><li><a href="https://wa.me/34645466308" data-wa="Hola Jenni, quiero hacer un encargo.">WhatsApp 645 46 63 08</a></li><li>Barcelona y L’Hospitalet</li></ul></div>
         <div><h3>Legal</h3><ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li></ul></div>
       </div>
@@ -206,7 +194,6 @@
     <div class="barra__info" aria-live="polite"><strong data-barra-total>0 €</strong><span data-barra-lineas></span></div>
     <a class="btn btn--primary btn--small" data-enviar href="https://wa.me/34645466308">Enviar por WhatsApp</a>
   </div>
-
   <script>
   /* Pedido por WhatsApp: sin servidor y sin guardar nada en el navegador. El enlace se recalcula en cada cambio. */
   (() => {
@@ -223,10 +210,10 @@
       for (const f of filas) {
         const n = carrito.get(f.dataset.producto) || 0, precio = Number(f.dataset.precio);
         f.querySelector('output').textContent = n;
-        f.querySelector('[data-menos]').disabled = n === 0;
+        f.querySelector('[data-menos]').disabled = n === 0; f.classList.toggle('en-pedido', n > 0);
         if (n) { unidades += n; total += n * precio; lineas.push(`• ${n} × ${f.dataset.producto} (${n * precio} €)`); }
       }
-      document.querySelector('[data-total]').textContent = `${total} €`;
+      const t = document.querySelector('[data-total]'); if (t.textContent !== `${total} €`) { t.textContent = `${total} €`; t.classList.remove('salta'); void t.offsetWidth; t.classList.add('salta'); }
       document.querySelector('[data-barra-total]').textContent = `${total} €`;
       document.querySelector('[data-barra-lineas]').textContent = `${unidades} ${unidades === 1 ? 'producto' : 'productos'}`;
       barra.hidden = unidades === 0;
@@ -249,5 +236,14 @@
   </script>
   <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
   document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script>
+  /* Aparición al hacer scroll. Sin script o con movimiento reducido, todo se ve desde el principio. */
+  (() => {
+    const els = document.querySelectorAll('[data-r]');
+    if (!('IntersectionObserver' in window)) { els.forEach((e) => e.classList.add('dentro')); return; }
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('dentro'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    els.forEach((e) => io.observe(e));
+  })();
+  </script>
 </body>
 </html>
